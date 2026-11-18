@@ -1,0 +1,362 @@
+{
+  "version": 2,
+  "checkedAt": "2026-11-18",
+  "sources": {
+    "sizes": "https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6",
+    "options": "https://kdp.amazon.com/en_US/help/topic/G201834180",
+    "color": "https://kdp.amazon.com/en_US/help/topic/GX56BFPW4BKNPGFW",
+    "paperbackCover": "https://kdp.amazon.com/en_US/help/topic/G201953020",
+    "hardcoverCover": "https://kdp.amazon.com/en_US/help/topic/GDTKFJPNQCBTMRV6",
+    "calculator": "https://kdp.amazon.com/cover-calculator",
+    "groundwoodCover": "https://kdp.amazon.com/en_US/help/topic/G201857950"
+  },
+  "customPaperback": {
+    "width": [
+      4,
+      8.5
+    ],
+    "height": [
+      6,
+      11.69
+    ]
+  },
+  "paperbackLimits": {
+    "regular": {
+      "black:white": [
+        24,
+        828
+      ],
+      "black:cream": [
+        24,
+        776
+      ],
+      "black:groundwood": [
+        24,
+        812
+      ],
+      "standard:white": [
+        72,
+        600
+      ],
+      "premium:white": [
+        24,
+        828
+      ]
+    },
+    "wide": {
+      "black:white": [
+        24,
+        800
+      ],
+      "black:cream": [
+        24,
+        750
+      ],
+      "black:groundwood": [
+        24,
+        784
+      ],
+      "standard:white": [
+        72,
+        600
+      ],
+      "premium:white": [
+        24,
+        800
+      ]
+    },
+    "large": {
+      "black:white": [
+        24,
+        590
+      ],
+      "black:cream": [
+        24,
+        550
+      ],
+      "black:groundwood": [
+        24,
+        578
+      ],
+      "standard:white": [
+        72,
+        600
+      ],
+      "premium:white": [
+        24,
+        590
+      ]
+    },
+    "a4": {
+      "black:white": [
+        24,
+        780
+      ],
+      "black:cream": [
+        24,
+        730
+      ],
+      "black:groundwood": [
+        24,
+        764
+      ],
+      "premium:white": [
+        24,
+        590
+      ]
+    },
+    "japanLarge": {
+      "black:white": [
+        24,
+        780
+      ],
+      "black:cream": [
+        24,
+        730
+      ],
+      "black:groundwood": [
+        24,
+        764
+      ],
+      "premium:white": [
+        24,
+        780
+      ]
+    }
+  },
+  "paperback": {
+    "us": [
+      {
+        "trim": [
+          5,
+          8
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          5.06,
+          7.81
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          5.25,
+          8
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          5.5,
+          8.5
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          6,
+          9
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          6.14,
+          9.21
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          6.69,
+          9.61
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          7,
+          10
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          7.44,
+          9.69
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          7.5,
+          9.25
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          8,
+          10
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          8.25,
+          6
+        ],
+        "limits": "wide"
+      },
+      {
+        "trim": [
+          8.25,
+          8.25
+        ],
+        "limits": "wide"
+      },
+      {
+        "trim": [
+          8.5,
+          8.5
+        ],
+        "limits": "large"
+      },
+      {
+        "trim": [
+          8.5,
+          11
+        ],
+        "limits": "large"
+      },
+      {
+        "trim": [
+          8.27,
+          11.69
+        ],
+        "limits": "a4"
+      }
+    ],
+    "jp": [
+      {
+        "trim": [
+          4.06,
+          7.17
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          4.13,
+          6.81
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          4.41,
+          6.85
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          5,
+          7.4
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          5.04,
+          7.17
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          5.83,
+          8.27
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          5.98,
+          8.58
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          5.98,
+          8.94
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          7.17,
+          10.12
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          7.17,
+          8.11
+        ],
+        "limits": "regular"
+      },
+      {
+        "trim": [
+          8.27,
+          10.12
+        ],
+        "limits": "japanLarge"
+      },
+      {
+        "trim": [
+          8.27,
+          11.69
+        ],
+        "limits": "japanLarge"
+      }
+    ]
+  },
+  "hardcover": [
+    [
+      5.5,
+      8.5
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      6.14,
+      9.21
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      8.25,
+      11
+    ]
+  ],
+  "hardcoverLimits": [
+    75,
+    550
+  ],
+  "nativeExport": {
+    "interior": "listed-trims-and-custom-paperback",
+    "maximumPages": 828,
+    "requiresEvenPages": true,
+    "bleed": true,
+    "hardcoverCover": "matching-measured-kdp-template-required"
+  }
+}

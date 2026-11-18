@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "start": "node server.mjs",
-    "test": "node --test lib/core.test.mjs",
+    "test": "node --test lib/*.test.mjs",
     "build": "node scripts/build.mjs",
-    "db:generate": "drizzle-kit generate"
+    "db:generate": "drizzle-kit generate",
+    "pretest": "npm run build"
   },
   "engines": {
     "node": ">=22"

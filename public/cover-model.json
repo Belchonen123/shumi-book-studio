@@ -1,0 +1,92 @@
+{
+  "version": 2,
+  "geometry": {
+    "bleed": 9,
+    "trim": 612,
+    "spinePerPage": 0.168984,
+    "safe": 36
+  },
+  "defaults": {
+    "version": 1,
+    "colors": {
+      "front": "#294c3c",
+      "back": "#e9e6d8",
+      "spine": "#294c3c"
+    },
+    "font": "Source Serif 4",
+    "image": {
+      "scene": 1,
+      "x": 54,
+      "y": 142,
+      "w": 504,
+      "h": 408
+    },
+    "textBoxes": [
+      {
+        "id": "title",
+        "panel": "front",
+        "x": 54,
+        "y": 35,
+        "w": 504,
+        "h": 100,
+        "size": 29,
+        "align": "left",
+        "color": "#fff7db"
+      },
+      {
+        "id": "author",
+        "panel": "front",
+        "x": 54,
+        "y": 560,
+        "w": 504,
+        "h": 30,
+        "size": 12,
+        "align": "left",
+        "color": "#fff7db"
+      },
+      {
+        "id": "series",
+        "panel": "back",
+        "x": 54,
+        "y": 60,
+        "w": 504,
+        "h": 90,
+        "size": 23,
+        "align": "left",
+        "color": "#294c3c"
+      },
+      {
+        "id": "description",
+        "panel": "back",
+        "x": 54,
+        "y": 168,
+        "w": 504,
+        "h": 310,
+        "size": 15,
+        "align": "left",
+        "color": "#52634a"
+      }
+    ]
+  },
+  "barcode": {
+    "x": 414,
+    "y": 504,
+    "w": 144,
+    "h": 86.4
+  },
+  "source": "https://kdp.amazon.com/en_US/help/topic/G201953020",
+  "checkedOn": "2026-11-18",
+  "paperbackSpineInchesPerPage": {
+    "black:white": 0.002252,
+    "black:cream": 0.0025,
+    "black:groundwood": 0.00235,
+    "standard:white": 0.002252,
+    "premium:white": 0.002347
+  },
+  "sources": {
+    "paperback": "https://kdp.amazon.com/en_US/help/topic/G201953020",
+    "groundwood": "https://kdp.amazon.com/en_US/help/topic/G201857950",
+    "hardcover": "https://kdp.amazon.com/en_US/help/topic/GDTKFJPNQCBTMRV6",
+    "calculator": "https://kdp.amazon.com/cover-calculator"
+  }
+}

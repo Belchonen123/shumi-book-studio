@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "page": {
+    "width": 612,
+    "height": 612,
+    "background": "#fffdf7"
+  },
+  "blankBackground": "#ffffff",
+  "bindings": {
+    "title": {
+      "path": "title",
+      "fallback": "Untitled book"
+    },
+    "series": {
+      "path": "metadata.series",
+      "fallback": ""
+    },
+    "author": {
+      "path": "metadata.author",
+      "fallback": "Author to be confirmed"
+    },
+    "imprint": {
+      "path": "metadata.imprint",
+      "fallback": "Publishing imprint to be confirmed"
+    },
+    "reference": {
+      "path": "reference",
+      "fallback": "Source passage to be confirmed"
+    },
+    "age": {
+      "path": "age",
+      "fallback": "3–7"
+    },
+    "discussion": {
+      "path": "discussion",
+      "join": "\n\n",
+      "fallback": "What did you notice?"
+    },
+    "parentNote": {
+      "path": "parentNote",
+      "fallback": "Read and wonder together."
+    }
+  },
+  "styles": {
+    "title": {
+      "kind": "text",
+      "x": 54,
+      "y": 64,
+      "w": 504,
+      "h": 120,
+      "font": "Source Serif 4",
+      "size": 30,
+      "bold": false,
+      "italic": false,
+      "color": "#294d3c",
+      "fill": "#fffdf7",
+      "fillOpacity": 0,
+      "opacity": 1,
+      "rotation": 0,
+      "padding": 0,
+      "align": "left"
+    },
+    "body": {
+      "kind": "text",
+      "x": 54,
+      "y": 198,
+      "w": 504,
+      "h": 330,
+      "font": "Source Sans 3",
+      "size": 17,
+      "bold": false,
+      "italic": false,
+      "color": "#415b36",
+      "fill": "#fffdf7",
+      "fillOpacity": 0,
+      "opacity": 1,
+      "rotation": 0,
+      "padding": 0,
+      "align": "left"
+    },
+    "activityBodyHeight": 96,
+    "activityBox": {
+      "x": 54,
+      "y": 315,
+      "w": 504,
+      "h": 235,
+      "radius": 5,
+      "stroke": "#c8d3bb",
+      "strokeWidth": 1
+    },
+    "footer": {
+      "x": 306,
+      "y": 566,
+      "font": "Source Sans 3",
+      "size": 8,
+      "color": "#839373",
+      "align": "center"
+    }
+  },
+  "supplements": {
+    "title": {
+      "title": "{{title}}",
+      "text": "{{series}}\n\n{{author}}"
+    },
+    "edition": {
+      "title": "About this edition",
+      "text": "An original retelling based on {{reference}}.\n\n{{series}}\n\nPublished by {{imprint}}.\n\nRead together, ask questions, and explore the source passage with a grown-up."
+    },
+    "read-together": {
+      "title": "Read together",
+      "text": "For children ages {{age}} and the grown-ups who read with them.\n\nLook closely. Wonder aloud. Take time to notice who shows care in the story."
+    },
+    "discussion": {
+      "title": "Let’s talk",
+      "text": "{{discussion}}"
+    },
+    "caregiver": {
+      "title": "A note for grown-ups",
+      "text": "{{parentNote}}"
+    },
+    "kindness": {
+      "title": "A little kindness",
+      "text": "Choose one kind action to do together today. Draw it below, or describe it to someone you trust.",
+      "activity": true
+    },
+    "retell": {
+      "title": "Tell it in your words",
+      "text": "What happened at the beginning?\n\nWhat changed in the middle?\n\nHow did the story end?"
+    },
+    "draw": {
+      "title": "Draw a moment",
+      "text": "Choose a moment from the story and draw what you remember.",
+      "activity": true
+    },
+    "words": {
+      "title": "Words to wonder about",
+      "text": "Choose three words you heard in the story. Ask a grown-up what they mean. Use each one in a new sentence."
+    },
+    "source": {
+      "title": "Where this story comes from",
+      "text": "{{reference}}\n\nThis book is a retelling, not a Bible translation. Read the source passage with a grown-up and talk about what is the same and what has been simplified."
+    },
+    "questions": {
+      "title": "Make room for questions",
+      "text": "What would you like to ask about this story?\n\nShare your questions with someone you trust. Different questions can help us notice new things."
+    },
+    "closing": {
+      "title": "Keep the story close",
+      "text": "{{series}}\n\n{{imprint}}\n\nThank you for reading together."
+    }
+  },
+  "layouts": {
+    "facing": {
+      "front": [
+        "title",
+        "edition",
+        "read-together"
+      ],
+      "scene": [
+        "text",
+        "art"
+      ],
+      "back": [
+        "discussion",
+        "caregiver",
+        "kindness",
+        "retell",
+        "closing"
+      ]
+    },
+    "overlay": {
+      "front": [
+        "title",
+        "edition",
+        "read-together"
+      ],
+      "scene": [
+        "art"
+      ],
+      "back": [
+        "discussion",
+        "caregiver",
+        "kindness",
+        "retell",
+        "draw",
+        "words",
+        "source",
+        "questions",
+        "closing"
+      ]
+    },
+    "single": {
+      "front": [
+        "title",
+        "edition",
+        "read-together",
+        "blank"
+      ],
+      "scene": [
+        "art",
+        "blank"
+      ],
+      "back": [
+        "discussion",
+        "caregiver",
+        "kindness",
+        "closing"
+      ]
+    }
+  }
+}
