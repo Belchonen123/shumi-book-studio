@@ -1,0 +1,3 @@
+import {sqliteTable,text,integer,index,uniqueIndex} from 'drizzle-orm/sqlite-core';
+export const books=sqliteTable('books',{id:text('id').primaryKey(),owner:text('owner').notNull(),title:text('title').notNull(),revision:integer('revision').notNull(),content:text('content').notNull(),updatedAt:text('updated_at').notNull()},t=>[index('books_owner_idx').on(t.owner)]);
+export const jobs=sqliteTable('jobs',{id:text('id').primaryKey(),owner:text('owner').notNull(),bookId:text('book_id'),kind:text('kind').notNull(),status:text('status').notNull(),createdAt:text('created_at').notNull(),error:text('error')},t=>[uniqueIndex('jobs_active_book_idx').on(t.bookId)]);
