@@ -144,7 +144,8 @@ for key,value in b['checks'].items():
     if not value:issues.append('Human review not recorded: '+key)
 name='print-interior.pdf' if PRINT else 'draft-interior.pdf';c=canvas.Canvas(str(OUT/name),pagesize=(PAGE,PAGE));c.setTitle(b['title']);count=0
 for count,im in enumerate(page_sequence(),1):
-    im=watermark(im,count);c.drawImage(ImageReader(im),0,0,width=PAGE,height=PAGE);c.showPage()
+    if not (b['layout']=='single' and (count==4 or (6<=count<=28 and count%2==0))):im=watermark(im,count)
+    c.drawImage(ImageReader(im),0,0,width=PAGE,height=PAGE);c.showPage()
 c.save()
 if count!=b['format']['pages']:issues.append(f'Page count mismatch: generated {count}, expected {b["format"]["pages"]}.')
 cover_name,cover=cover_pdf()
