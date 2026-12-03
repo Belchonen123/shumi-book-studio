@@ -2,6 +2,7 @@
 export const creationStageNames=Object.freeze(['Brief','Story','Characters','Artwork','Layout & review']);
 const tabs=['','manuscript','characters','design','storyboard'];
 const active=new Set(['queued','running','pausing']);
+export function canEditDuringProduction(job){return Boolean(job&&(job.active||active.has(job.status))&&job.bookReady!==false&&job.stage==='illustration'&&job.completedImages>0);}
 const guidance=[
  {selector:'[name="title"]',message:'Shape the brief here. Your existing form entries stay in place.'},
  {selector:'[name="storyDirection"], [name="age"]',message:'Set the reading age and story direction here. Create the story draft when your brief is ready; then this step opens its editable manuscript.'},
@@ -26,7 +27,7 @@ export function creationStepIntent(value,context={}){
  if(context.jobId&&(!job||context.jobId!==job.id))return {kind:'jobs',step,jobId:context.jobId,message:'Refresh this production job before opening its saved work.'};
  if(job){
   if(context.bookId&&job.bookId&&context.bookId!==job.bookId)return {...brief,message:'This brief and saved book no longer match. Choose the intended book from My books.'};
-  if(job.active||active.has(job.status)||!job.bookId||job.bookReady===false)return {kind:'jobs',step,jobId:job.id,message:job.active||active.has(job.status)?'This book is still being created. Follow its progress or pause to edit on the production desk.':'The saved book is not ready to open yet. Review this job on the production desk.'};
+  if((job.active||active.has(job.status))&&!canEditDuringProduction(job)||!job.bookId||job.bookReady===false)return {kind:'jobs',step,jobId:job.id,message:job.active||active.has(job.status)?'This book is still being created. Follow its progress or pause to edit on the production desk.':'The saved book is not ready to open yet. Review this job on the production desk.'};
   const checkpointStage=job.checkpoint?.kind==='manuscript'?1:job.checkpoint?.kind==='characters'?2:null;
   if(checkpointStage!==null&&step>checkpointStage)return {kind:'book',step:checkpointStage,requestedStep:step,bookId:job.bookId,job,tab:tabs[checkpointStage],stageNavigation:true,message:checkpointStage===1?'Review the story checkpoint first. Character and artwork requests remain paused until you approve it.':'Review the character checkpoint first. Page artwork remains paused until you approve the reference.'};
   return {kind:'book',step,bookId:job.bookId,job,tab:tabs[step],stageNavigation:true};
